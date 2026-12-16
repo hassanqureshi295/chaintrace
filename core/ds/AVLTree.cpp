@@ -216,7 +216,6 @@ AVLTree::Node* AVLTree::removeNode(
             successor->timeStep
         );
 
-        distinctCount--;
     }
 
     updateHeight(node);
